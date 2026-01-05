@@ -1,0 +1,8 @@
+{
+    "title.dropped-item-glow.config": "Dropped Item Glow Settings",
+    "category.dropped-item-glow.general": "General",
+    "option.dropped-item-glow.enabled": "Enable Item Glow",
+    "tooltip.dropped-item-glow.enabled": "When enabled, dropped items will have a white glowing outline.",
+    "option.dropped-item-glow.render_through_blocks": "Render Through Blocks",
+    "tooltip.dropped-item-glow.render_through_blocks": "When enabled, the glow effect will be visible even when the item is behind blocks."
+}
